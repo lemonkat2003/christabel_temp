@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=IM+Fell+English:ital@0;1&display=swap');
+:root{--cream:#f4e7cb;--muted:#c6b89e;--gold:#d1ae75;--black:#0d0c10;--frame:#78664c}*{box-sizing:border-box}html,body{padding:0;margin:0;width:100%;height:100%;background:#08080a;color:var(--cream);font-family:'IM Fell English',Georgia,serif}button{cursor:pointer;font:inherit;color:inherit}.stage{position:relative;height:100vh;height:100dvh;min-height:570px;isolation:isolate;overflow:hidden;background:#111}.bg{position:absolute;inset:0;background:center/cover no-repeat;transition:opacity .35s;z-index:-4}.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,5,8,.6),transparent 25%,rgba(3,4,5,.06) 50%,rgba(5,4,6,.88) 100%);z-index:-3;pointer-events:none}.grain{position:absolute;inset:0;opacity:.11;pointer-events:none;z-index:2;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}.topbar{position:absolute;left:0;right:0;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:23px clamp(18px,4vw,58px);border-bottom:1px solid #d9c49c23;background:linear-gradient(#0d0d11aa,transparent)}.logo{text-decoration:none;color:var(--cream);font:600 16px Cinzel,Georgia,serif;letter-spacing:.23em;white-space:nowrap}.logo:first-letter{color:var(--gold)}.chapter,.location,.smallbtn,.speaker,.prompt,.progress,.eyebrow,.primary,.outline,.choice .index{font-family:Cinzel,Georgia,serif}.chapter{font-size:11px;text-transform:uppercase;letter-spacing:.28em;color:#dfcbb0}.toolbar{display:flex;gap:9px}.smallbtn{background:#16101488;border:1px solid #cdb79066;padding:9px 12px;font-size:10px;letter-spacing:.06em;backdrop-filter:blur(7px)}.smallbtn:hover,.outline:hover{background:#8e704d60}.location{position:absolute;top:18%;left:clamp(25px,5vw,75px);font-size:11px;letter-spacing:.3em;color:#f1dfba;text-shadow:0 2px 10px #000;z-index:3}.location:before{content:'✦';margin-right:12px;color:var(--gold)}.portrait-group{position:absolute;inset:0;pointer-events:none;z-index:0}.portrait{position:absolute;bottom:20%;height:min(67vh,660px);max-width:48vw;object-fit:contain;object-position:bottom;filter:drop-shadow(0 14px 35px #0009);opacity:0;transition:opacity .22s ease;}.portrait.left{left:8%}.portrait.right{right:9%;transform:scaleX(-1)}.portrait.visible{opacity:1}.portrait.dim{opacity:.6}.bottom{position:absolute;z-index:4;bottom:7%;width:min(970px,calc(100% - 42px));left:50%;transform:translateX(-50%)}.dialogue{position:relative;background:linear-gradient(120deg,#141117eb,#0a0b0ced);border:1px solid #9c805f;box-shadow:0 0 0 5px #100e0dcc,0 0 0 6px #b79b6366,0 16px 55px #0009;min-height:162px;padding:24px 32px 34px;cursor:pointer}.dialogue:before,.dialogue:after{position:absolute;content:'❧';color:#c3a778;opacity:.7;font-size:23px;top:8px}.dialogue:before{left:8px}.dialogue:after{right:8px;transform:scaleX(-1)}.speaker{text-transform:uppercase;font-size:12px;font-weight:600;letter-spacing:.2em;color:var(--gold);margin-bottom:10px}.dialogueText{font-size:clamp(17px,1.8vw,23px);line-height:1.36;white-space:pre-line;margin:0;padding-right:12px;text-shadow:0 1px 1px #000}.dialogueText.narration{font-style:italic;color:#e8dbca}.prompt{margin-top:15px;text-align:right;color:#bca88a;font-size:9px;letter-spacing:.21em}.prompt span{font-size:17px;margin-left:9px;display:inline-block;animation:bob 1.3s infinite ease-in-out}@keyframes bob{50%{transform:translateY(5px)}}.choices{display:grid;gap:10px;margin-bottom:17px}.choice{border:1px solid #b79563aa;background:linear-gradient(90deg,#131013f5,#151414ed);padding:16px 18px;display:flex;align-items:center;gap:18px;text-align:left;color:#f5e7d1;font-size:clamp(16px,1.5vw,19px);transition:background .2s,transform .2s}.choice:hover,.choice:focus-visible{background:#463327ed;transform:translateX(4px);outline:1px solid #ddbe8e}.choice .index{font-size:12px;color:#c3a16c}.progress{position:absolute;bottom:2.1%;left:50%;transform:translateX(-50%);width:min(970px,calc(100% - 42px));display:flex;justify-content:space-between;letter-spacing:.2em;color:#a39277;font-size:10px}.overlay{display:none;position:fixed;inset:0;z-index:30;background:#08080de9;align-items:center;justify-content:center;padding:20px;overflow:auto;backdrop-filter:blur(12px)}.overlay.visible{display:flex}.modal{width:min(650px,100%);max-height:calc(100vh - 32px);overflow:auto;border:1px solid #8f7451;box-shadow:0 0 0 6px #161116,0 0 0 7px #7e6d50,0 18px 100px #000;padding:clamp(25px,5vw,52px);text-align:center;background:radial-gradient(circle at 50% 0%,#342a26 0%,#171216 49%,#0e0c11 100%);position:relative}.ornament{color:#c1a477;letter-spacing:.3em;margin-bottom:26px}.eyebrow{color:#c8a778;letter-spacing:.28em;font-size:10px;line-height:1.8}.titleModal h1{font-family:Cinzel,serif;font-size:clamp(52px,9vw,91px);letter-spacing:.035em;font-weight:400;margin:5px 0 7px}.subtitle{font-size:clamp(19px,2.2vw,24px);font-style:italic;line-height:1.4;color:#e2d4b7;margin:20px 0}.miniRule{width:100px;height:1px;background:#aa8f63;margin:24px auto}.intro,.muted{font-size:17px;line-height:1.6;color:#cbbca3}.primary,.outline{display:block;margin:26px auto 0;max-width:100%;background:#aa8756;border:1px solid #e0b97c;color:#120c0a;padding:17px 27px;letter-spacing:.15em;font-size:11px;min-width:235px;transition:transform .2s,background .2s}.primary:hover{background:#d2b388;transform:translateY(-2px)}.primary span{margin-left:20px}.outline{background:transparent;color:#e1c9a6;border-color:#8e7653;margin-top:12px}.footnote{color:#938876;font-style:italic;font-size:12px;line-height:1.5;margin-top:25px}.historyModal{text-align:left}.historyModal h2,.endingModal h2{font-family:Cinzel,Georgia,serif;font-size:31px;font-weight:400}.close{position:absolute;right:17px;top:12px;background:none;border:none;font-size:28px;color:#c5ab8a}.historyItems{display:grid;gap:12px;max-height:40vh;overflow:auto;margin-top:22px}.historyItem{border:1px solid #877354;background:#1c191b;padding:14px;text-align:left}.historyItem:hover{background:#3b2b28}.historyItem strong{display:block;font:12px Cinzel;color:#ddbe91;letter-spacing:.06em;margin-bottom:7px}.historyItem span{color:#d6cab7;font-size:15px}.modalActions{display:flex;gap:10px;flex-wrap:wrap}.modalActions button{flex:1;min-width:190px;padding:13px}.endingModal{max-width:560px}.endingModal h2{font-size:38px}.endingModal .outline{margin-bottom:5px}@media(max-width:650px){.stage{min-height:520px}.topbar{padding:15px 14px;gap:6px}.logo{font-size:12px;letter-spacing:.12em}.chapter{display:none}.toolbar{gap:4px}.smallbtn{padding:8px;font-size:10px}.smallbtn span{display:none}.location{top:14%;left:17px;font-size:9px}.portrait{height:48vh;max-width:70vw;bottom:27%}.portrait.left{left:-5%}.portrait.right{right:-5%}.bottom{bottom:8%;width:calc(100% - 30px)}.dialogue{min-height:170px;padding:19px 19px 26px}.dialogueText{font-size:18px;max-height:25vh;overflow:auto}.speaker{font-size:11px}.choices{gap:7px}.choice{padding:13px 12px;font-size:16px}.progress{bottom:2%;font-size:8px;width:calc(100% - 30px)}}@media(max-height:720px) and (min-width:651px){.bottom{bottom:8%}.dialogue{min-height:125px;padding:15px 27px}.portrait{bottom:22%;height:60vh}.dialogueText{font-size:18px;max-height:25vh;overflow:auto}}@media(prefers-reduced-motion:reduce){.prompt span{animation:none}*{transition:none!important}}
+
+/* The music details are attached to the music button, not permanently visible. */
+.musicControl{position:relative;display:flex;align-items:center}
+.musicInfo{position:absolute;right:0;top:calc(100% + 10px);z-index:10;display:flex;align-items:center;gap:11px;color:#f1dfba;background:#0c0b10ed;border:1px solid #b795638a;padding:10px 12px;font:10px Cinzel,Georgia,serif;letter-spacing:.08em;backdrop-filter:blur(9px);white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-5px);transition:opacity .16s ease,transform .16s ease,visibility .16s}
+/* Invisible hover bridge prevents the panel closing while moving from button to slider. */
+.musicInfo::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+.musicControl:hover .musicInfo,.musicControl:focus-within .musicInfo{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0)}
+.musicTag,.musicInfo label{color:#bda17a;font-size:9px}.musicInfo input{width:82px;accent-color:#c6a373}.musicInfo input:disabled{opacity:.4}
+@media(max-width:650px){.musicInfo{right:0;top:calc(100% + 8px);gap:6px;padding:9px;font-size:9px}.musicTag,.musicInfo label{display:none}.musicInfo input{width:80px}}
+
+/* Cinematic story cutaways, layered over the existing unmodified GIF backgrounds. */
+.sceneFigures{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.sceneFigure{position:absolute;object-fit:contain;object-position:bottom center;bottom:22%;height:55%;max-width:31%;filter:drop-shadow(0 15px 23px #000a);animation:figureAppear .7s both ease-out}
+@keyframes figureAppear{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+/* Five distinct replaceable warrior portraits close in around Geraldine. */
+.effect-warriors:before{content:'';position:absolute;inset:7% 0 21%;background:radial-gradient(ellipse at center,#240d18ad,transparent 70%)}
+.effect-warriors .sceneFigure{height:49%;max-width:25%;bottom:25%;animation:warriorAdvance 2.2s ease-out both}
+.effect-warriors .w1{left:0%;--dx:28px;animation-delay:.05s}
+.effect-warriors .w2{left:15%;--dx:20px;animation-delay:.16s}
+.effect-warriors .w3{right:0%;--dx:-28px;animation-delay:.08s}
+.effect-warriors .w4{right:15%;--dx:-20px;animation-delay:.2s}
+.effect-warriors .w5{right:30%;--dx:-10px;animation-delay:.32s}
+.effect-warriors .victim{left:42%;bottom:25%;height:51%;z-index:2;max-width:24%;filter:drop-shadow(0 10px 25px #000);animation:figureAppear .7s both}
+@keyframes warriorAdvance{0%{opacity:0;transform:translateX(var(--dx)) scale(.95)}100%{opacity:1;transform:translateX(0) scale(1)}}
+.effect-ghost .spirit,.effect-mother .spirit{left:12%;height:55%;opacity:.42;filter:grayscale(.32) drop-shadow(0 0 23px #d4e7ff66);animation:ghostAppear 3.2s ease-in-out both}
+@keyframes ghostAppear{0%{opacity:0;transform:translateY(22px)}35%{opacity:.43;transform:translateY(7px)}100%{opacity:.3;transform:translateY(0)}}
+.effect-mastiff .mastiff{left:10%;height:42%;animation:dogReact 1.1s ease-out both;transform-origin:bottom center}
+@keyframes dogReact{0%{opacity:0;transform:translateY(12px) rotate(-3deg)}40%{opacity:1;transform:translateY(-7px) rotate(2deg)}100%{opacity:1;transform:translateY(0) rotate(0)}}
+.effect-dreamAnimals .dove{left:24%;height:47%;animation:doveDream 4s ease-in-out infinite alternate}
+.effect-dreamAnimals .snake{right:19%;height:46%;animation:snakeDream 4s ease-in-out infinite alternate}
+@keyframes doveDream{from{opacity:.83;transform:translateY(5px) rotate(-2deg)}to{opacity:1;transform:translateY(-7px) rotate(2deg)}}
+@keyframes snakeDream{from{opacity:1;transform:translate(0,5px) rotate(-4deg)}to{opacity:.85;transform:translate(-11px,-6px) rotate(4deg)}}
+.effect-cameo .cameo,.effect-roland .cameo,.effect-bracy .cameo,.effect-porter .cameo,.effect-serpentEyes .cameo,.effect-geraldine .cameo{right:12%;height:55%}
+@media(max-width:650px){.sceneFigure{bottom:30%;height:39%;max-width:44%}.effect-warriors .sceneFigure{height:35%;bottom:32%;max-width:32%}.effect-warriors .victim{left:36%;height:40%;max-width:35%}.effect-ghost .spirit,.effect-mother .spirit{height:40%;left:3%}.effect-mastiff .mastiff{height:33%;left:3%}.effect-dreamAnimals .dove{height:35%;left:8%}.effect-dreamAnimals .snake{height:35%;right:8%}.effect-roland .cameo,.effect-bracy .cameo,.effect-porter .cameo,.effect-serpentEyes .cameo,.effect-geraldine .cameo{height:41%;right:4%}}
+@media(prefers-reduced-motion:reduce){.sceneFigure{animation:none!important}.effect-ghost .spirit,.effect-mother .spirit{opacity:.35}}
+
+/* V2: user-supplied animated animal cutouts. No whole-image sway/rotation;
+   each GIF itself animates the mouth, tongue or wings. */
+.effect-mastiff .mastiff{left:10%;bottom:24%;height:44%;max-width:42%;animation:figureAppear .5s ease-out both;transform:none}
+.effect-dreamAnimals .dove{left:20%;bottom:29%;height:41%;max-width:37%;animation:figureAppear .5s ease-out both;transform:none}
+.effect-dreamAnimals .snake{right:18%;bottom:26%;height:43%;max-width:37%;animation:figureAppear .5s ease-out both;transform:none}
+@media(max-width:650px){
+ .effect-mastiff .mastiff{left:2%;bottom:32%;height:32%;max-width:55%}
+ .effect-dreamAnimals .dove{left:6%;bottom:34%;height:30%;max-width:47%}
+ .effect-dreamAnimals .snake{right:5%;bottom:33%;height:31%;max-width:47%}
+}
+
+/* Candle extinguished on the gown-refusal route. */
+.sceneFigures.effect-darkness { background: rgba(0,0,0,.88); }
+
+/* V8: compact, readable dialogue and touch-friendly responsive layout. */
+[hidden]{display:none!important}
+.stage{min-height:0}
+.dialogue{min-height:162px;padding:16px 28px 14px}
+.dialogueText{font-size:clamp(20px,2vw,25px);line-height:1.42;max-height:none;overflow-wrap:anywhere;padding-right:0}
+.speaker{margin-bottom:7px}.prompt{margin-top:8px}
+.choices{margin:12px 0 0}.choice{min-height:44px;overflow-wrap:anywhere}
+.bottom{bottom:max(6%,calc(env(safe-area-inset-bottom) + 20px))}
+button{touch-action:manipulation}.dialogue{touch-action:manipulation}
+@media(max-width:650px){
+ .topbar{display:grid;grid-template-columns:1fr auto;gap:6px;padding:calc(7px + env(safe-area-inset-top)) 12px 8px}
+ .chapter{display:block;grid-column:1/-1;grid-row:2;text-align:center;font-size:10px;letter-spacing:.12em}
+ .toolbar{grid-column:2;grid-row:1}.smallbtn{min-width:44px;min-height:44px;padding:6px;font-size:16px}
+ .bottom{width:calc(100% - 28px);bottom:calc(env(safe-area-inset-bottom) + 23px)}
+ .dialogue{padding:14px 18px 10px;min-height:170px}.dialogueText{font-size:20px;line-height:1.38;max-height:none;overflow:visible}
+ .dialogue:before,.dialogue:after{font-size:15px;top:4px}.speaker{padding-left:5px;font-size:10px}
+ .choice{font-size:17px;padding:10px 12px;gap:10px}.choices{gap:7px;margin-top:11px}
+ .portrait{bottom:24%;height:49%;max-width:76vw}.progress{bottom:calc(env(safe-area-inset-bottom) + 5px)}
+ .modal{max-height:calc(100dvh - 40px);padding:25px 18px}.titleModal h1{font-size:clamp(38px,12vw,65px)}
+ .musicInfo{position:fixed;right:12px;top:calc(env(safe-area-inset-top) + 57px)}
+}
+@media(max-height:500px){
+ .topbar{padding:5px 12px}.smallbtn{min-height:36px}.bottom{bottom:17px;max-height:calc(100dvh - 75px);overflow:auto;padding:6px;width:min(850px,calc(100% - 20px))}
+ .dialogue{padding:9px 20px;min-height:125px}.dialogueText{font-size:19px;line-height:1.25}.speaker{margin-bottom:4px}.prompt{margin-top:3px}.choices{gap:4px;margin-top:6px}.choice{padding:7px 12px;min-height:44px}.progress{bottom:3px}.portrait{height:65%;bottom:15%}
+}
